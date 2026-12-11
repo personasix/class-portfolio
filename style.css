@@ -532,3 +532,12 @@ footer {
     font-size: 0.9rem;
     line-height: 1.6;
 }
+
+.image-credits a {
+    color: var(--link-color);
+    text-decoration: underline;
+}
+
+.image-credits a:hover {
+    text-decoration-thickness: 2px;
+}
