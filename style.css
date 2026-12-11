@@ -526,3 +526,9 @@ footer {
     line-height: 1.75;
     max-width: 75ch;
 }
+
+.image-credits p,
+.image-credits li {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
