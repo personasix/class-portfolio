@@ -1,0 +1,333 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Zachary Laza">
+    <meta name="description" content="A UX design case study exploring improvements to YouTube's Watch Later and Subscriptions features.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js" defer></script>
+    <script src="script.js" defer></script>
+
+    <title>YouTube UX Redesign | Zachary Laza</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html">
+            <img src="images/logo.png" alt="Zachary Laza homepage">
+        </a>
+
+        <nav id="menu" class="wayfinder" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+
+            <button class="theme-toggle" type="button"
+                    aria-pressed="false" hidden>
+                Switch to dark mode
+            </button>
+        </nav>
+    </header>
+
+    <main class="case-study">
+
+        <section class="case-study-intro">
+
+            <a class="back-link" href="index.html#projects">
+                &larr; Back to Projects
+            </a>
+
+            <p class="case-study-label">Case Study 02</p>
+
+            <h1>Improving Content Organization on YouTube</h1>
+
+            <p class="case-study-subtitle">
+                Exploring ways to make Watch Later and
+                Subscriptions more useful.
+            </p>
+
+            <p><strong>Project Type:</strong> Academic UX Design Project</p>
+
+            <p><strong>Tools:</strong> Figma</p>
+
+            <p><strong>Skills:</strong> UX Design, Interface Design,
+                Prototyping, Information Architecture</p>
+
+            <figure>
+                <img src="images/figma-overview.png"
+                     alt="Seven Figma screens showing my proposed
+                     YouTube interface improvements">
+
+                <figcaption>
+                    An overview of my original Figma prototype.
+                </figcaption>
+            </figure>
+
+        </section>
+
+        <section>
+            <h2>Overview</h2>
+
+            <p>
+                For this project, I developed a Figma prototype
+                exploring improvements to YouTube's Watch Later
+                and Subscriptions features.
+            </p>
+
+            <p>
+                As someone who regularly uses YouTube, I noticed
+                that I rarely used either feature despite their
+                intended usefulness. I wanted to understand what
+                made these features unappealing to me and explore
+                how changes to their organization and functionality
+                could improve the experience.
+            </p>
+        </section>
+
+        <section>
+            <h2>Identifying the Problem</h2>
+
+            <h3>Watch Later</h3>
+
+            <p>
+                I rarely found myself saving videos to Watch Later
+                because I never saw much of a reason to use it.
+            </p>
+
+            <p>
+                The lack of useful organization and filtering made
+                the feature feel less valuable to me. I wanted to
+                explore how giving users more control over their
+                saved videos could make Watch Later a more useful
+                part of their browsing experience.
+            </p>
+
+            <h3>Subscriptions</h3>
+
+            <p>
+                Having used YouTube for years, I had accumulated
+                subscriptions to numerous channels that I no
+                longer actively watched.
+            </p>
+
+            <p>
+                This made my Subscriptions feed feel cluttered,
+                and finding videos from creators I currently enjoyed
+                became more difficult. I wanted a way to prioritize
+                those creators without having to unsubscribe
+                from older channels.
+            </p>
+        </section>
+
+        <section>
+            <h2>Design Objectives</h2>
+
+            <p>
+                Based on my personal experiences, I established
+                the following goals for my redesign:
+            </p>
+
+            <ul>
+                <li>Give users more reasons to save and revisit videos.</li>
+                <li>Improve the organization of saved content.</li>
+                <li>Reduce clutter within the Subscriptions feed.</li>
+                <li>Help users find specific videos and creators.</li>
+                <li>Maintain YouTube's familiar visual design.</li>
+            </ul>
+        </section>
+
+
+        <section>
+            <h2>Watch Later Redesign</h2>
+
+            <p>
+                My approach to redesigning Watch Later focused
+                on making saved content more useful through
+                search and filtering.
+            </p>
+
+            <h3>Category Filters</h3>
+
+            <p>
+                I introduced category-based filters that allow
+                users to narrow down their saved videos based
+                on what they are interested in watching.
+            </p>
+
+            <p>
+                For example, selecting the Music filter would
+                allow someone to browse their saved music videos
+                without having to search through unrelated content.
+            </p>
+
+
+            <figure>
+                <img src="images/watch-later-music.png"
+                     alt="Watch Later prototype displaying videos
+                     under the selected Music category"
+                     loading="lazy">
+
+                <figcaption>
+                    The Music filter demonstrates how users could
+                    narrow down their saved videos by category.
+                </figcaption>
+            </figure>
+
+            <h3>Dedicated Search</h3>
+
+            <p>
+                I also introduced a search function specifically
+                for Watch Later, allowing users to find individual
+                videos within their saved collection.
+            </p>
+
+            <figure>
+                <img src="images/watch-later-search.png"
+                     alt="Watch Later prototype displaying a filtered
+                     search result"
+                     loading="lazy">
+
+                <figcaption>
+                    A dedicated search function for finding
+                    specific saved videos.
+                </figcaption>
+            </figure>
+
+            <p>
+                Together, these features are intended to make
+                Watch Later feel more like a useful personal
+                content library rather than a collection of
+                forgotten videos.
+            </p>
+        </section>
+
+        <section>
+            <h2>Subscriptions Redesign</h2>
+
+            <p>
+                For the Subscriptions page, I focused on giving
+                users greater control over the content they see.
+            </p>
+
+            <h3>Favorites</h3>
+
+            <p>
+                I introduced a Favorites feature that allows users
+                to prioritize content from creators they currently
+                enjoy without needing to unsubscribe from other
+                channels.
+            </p>
+
+            <figure>
+                <img src="images/subscriptions-favorites.png"
+                     alt="Subscriptions prototype displaying the
+                     Favorites feed"
+                     loading="lazy">
+
+                <figcaption>
+                    The Favorites feed allows users to prioritize
+                    content from selected creators.
+                </figcaption>
+            </figure>
+
+            <h3>Filtering and Search</h3>
+
+            <p>
+                Additional filtering and search options provide
+                alternative ways to navigate the feed, helping
+                users find relevant content rather than browsing
+                through their entire collection of subscriptions.
+            </p>
+
+
+            <figure>
+                <img src="images/subscriptions-latest.png"
+                     alt="Subscriptions prototype displaying the
+                     Latest filtered view"
+                     loading="lazy">
+
+                <figcaption>
+                    The Latest filter provides another way to
+                    organize content within the Subscriptions feed.
+                </figcaption>
+            </figure>
+        </section>
+
+
+        <section>
+            <h2>Prototyping</h2>
+
+            <p>
+                Using Figma, I developed seven screens demonstrating
+                different aspects of my proposed redesign:
+            </p>
+
+            <ul>
+                <li>Homepage</li>
+                <li>Watch Later</li>
+                <li>Watch Later Music</li>
+                <li>Watch Later Search</li>
+                <li>Subscriptions</li>
+                <li>Subscriptions Latest</li>
+                <li>Subscriptions Favorites</li>
+            </ul>
+
+            <p>
+                I maintained YouTube's existing visual language
+                so that the proposed features would feel like
+                natural extensions of the platform.
+            </p>
+
+            <p>
+                Rather than redesigning the entire website,
+                I focused on improving specific features that
+                I felt could provide more value to users.
+            </p>
+
+        </section>
+
+        <section>
+            <h2>Reflection</h2>
+
+            <p>
+                This project helped me recognize that the existence
+                of a feature doesn't necessarily make it useful.
+                Users also need a reason to incorporate that
+                feature into their regular habits.
+            </p>
+
+            <p>
+                My redesign explored how better organization and
+                personalization could address that problem without
+                significantly changing the overall interface.
+            </p>
+
+            <p>
+                Because my initial observations were based on
+                personal experience, a next step would be to
+                conduct user interviews and usability testing.
+                This would help me determine whether other users
+                experience similar frustrations and whether my
+                proposed solutions would address their needs.
+            </p>
+
+            <a class="case-study-link" href="index.html#projects">
+                &larr; Back to Projects
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 Zachary Laza</p>
+    </footer>
+
+</body>
+</html>

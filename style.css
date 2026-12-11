@@ -104,11 +104,11 @@ nav a {
     font-weight: bold;
     text-decoration: none;
     text-transform: uppercase;
+    padding: 5px;
 }
 
 nav a:hover {
     background-color: var(--cyan);
-    padding: 5px;
 }
 
 .theme-toggle {
@@ -140,6 +140,11 @@ main {
     max-width: 900px;
     margin: 30px auto;
     padding: 20px;
+}
+
+main p {
+    font-size: 1rem;
+    line-height: 1.7;
 }
 
 section {
@@ -221,11 +226,16 @@ summary {
     box-shadow: 8px 8px 0 var(--pink);
 }
 
+#about p,
+.case-study section > p {
+    max-width: 75ch;
+}
+
 #projects {
     display: grid;
     grid-template-columns: 1fr;
     gap: 25px;
-    align-items: start;
+    align-items: stretch;
     box-shadow: 8px 8px 0 var(--cyan);
     
 }
@@ -318,4 +328,201 @@ footer {
         padding-left: 30px;
         padding-right: 30px;
     }
+}
+
+
+/* CASE STUDY STYLES */
+
+/* Homepage project cards */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.project-skills {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Case study links */
+
+.case-study-link {
+    display: inline-block;
+    background-color: var(--pink);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    box-shadow: 4px 4px 0 var(--border-color);
+    padding: 10px 15px;
+    margin-top: 15px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.case-study-link:hover {
+    background-color: var(--cyan);
+}
+
+.project-card .case-study-link {
+    color: var(--dark);
+}
+
+/* Case study page layout */
+
+.case-study-intro {
+    box-shadow: 8px 8px 0 var(--cyan);
+}
+
+.case-study-label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+.case-study-subtitle {
+    font-size: 1.15rem;
+    line-height: 1.5;
+}
+
+.back-link {
+    color: var(--link-color);
+    font-weight: bold;
+}
+
+.case-study h3 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.case-study li {
+    line-height: 1.6;
+    margin-bottom: 8px;
+}
+
+.case-study section:nth-child(even) {
+    box-shadow: 8px 8px 0 var(--pink);
+}
+
+/* Images and captions */
+
+.case-study figure {
+    margin: 25px 0;
+}
+
+.case-study figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--border-color);
+}
+
+.case-study figcaption {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* metrics for the tokon video */
+
+.project-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.project-metrics .metric {
+    background-color: var(--cyan);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    box-shadow: 4px 4px 0 var(--border-color);
+    padding: 20px 10px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.metric strong {
+    display: block;
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 8px;
+
+}
+
+.metric span {
+    font-size: 0.9rem;
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+@media (min-width: 900px) {
+    .project-metrics {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Work-in-progress label */
+
+.project-status {
+    display: inline-block;
+    background-color: var(--cyan);
+    color: var(--dark);
+    border: 2px solid var(--dark);
+    padding: 5px 10px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+/* Responsive case study layout */
+
+@media (min-width: 600px) {
+    .case-study section {
+        padding: 30px;
+    }
+}
+
+@media (min-width: 900px) {
+    .case-study section {
+        padding: 35px;
+    }
+
+    .case-study-subtitle {
+        font-size: 1.3rem;
+    }
+}
+
+@media (min-width: 1200px) {
+    .case-study section {
+        padding: 40px;
+    }
+}
+
+.project-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+}
+
+.project-card .case-study-link {
+    margin-top: auto;
+}
+
+@media (min-width: 900px) {
+    .project-card h3 {
+        min-height: 3em;
+    }
+}
+
+.case-study section > p {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    max-width: 75ch;
 }
